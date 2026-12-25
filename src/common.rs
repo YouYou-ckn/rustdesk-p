@@ -1317,7 +1317,7 @@ fn get_api_server_(api: String, custom: String) -> String {
             return format!("http://{}", s);
         }
     }
-    "https://rd.fenyew.cn:32114".to_owned()
+    "https://api.fenyew.cn:32123".to_owned()
 }
 
 #[inline]
